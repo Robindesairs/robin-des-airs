@@ -1,0 +1,5 @@
+# Dépôt archivé : aucune construction ne doit partir d'ici.
+[build]
+  ignore = "exit 0"
+  command = "exit 1"
+  publish = "ne-pas-publier"
